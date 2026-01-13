@@ -1,0 +1,9 @@
+# Simulate output of busctl tree xyz.openbmc_project.Inventory
+`-/xyz
+  `-/xyz/openbmc_project
+    `-/xyz/openbmc_project/inventory
+      `-/xyz/openbmc_project/inventory/system
+        `-/xyz/openbmc_project/inventory/system/chassis  <-- Object Path
+          |- xyz.openbmc_project.Inventory.Item.Chassis  <-- Interface 1
+          `- xyz.openbmc_project.Inventory.Decorator.AssetTag <-- Interface 2
+             |- AssetTag: "TW-2026-PM-001"               <-- Property

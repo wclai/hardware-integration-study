@@ -1,0 +1,25 @@
+{
+  "xyz.openbmc_project.Inventory": {
+    "/xyz/openbmc_project/inventory/system/chassis": {
+      "Interfaces": {
+        "xyz.openbmc_project.Inventory.Decorator.AssetTag": {
+          "AssetTag": "TW-2026-PM-001"
+        },
+        "xyz.openbmc_project.Inventory.Item.Chassis": {
+          "Manufacturer": "Foxconn",
+          "Model": "2U-Server"
+        }
+      }
+    }
+  },
+  "xyz.openbmc_project.Sensor": {
+    "/xyz/openbmc_project/sensors/temperature/cpu0": {
+      "Interfaces": {
+        "xyz.openbmc_project.Sensor.Value": {
+          "Value": 52.5,
+          "Unit": "xyz.openbmc_project.Sensor.Value.Unit.DegreesC"
+        }
+      }
+    }
+  }
+}

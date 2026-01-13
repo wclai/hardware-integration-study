@@ -1,0 +1,23 @@
+{
+  "@odata.id": "/redfish/v1/Chassis/rackmount1/Thermal",
+  "@odata.type": "#Thermal.v1_7_1.Thermal",
+  "Id": "Thermal",
+  "Name": "Chassis-Thermal-Health",
+  "Temperatures": [
+    {
+      "Name": "CPU1-Inlet-Temp",
+      "ReadingCelsius": 32.5,
+      "UpperThresholdCritical": 85.0,
+      "Status": { "State": "Enabled", "Health": "OK" }
+    }
+  ],
+  "Fans": [
+    {
+      "Name": "System-Fan-1",
+      "Reading": 4500,
+      "ReadingUnits": "RPM",
+      "LowerThresholdCritical": 500,
+      "Status": { "State": "Enabled", "Health": "OK" }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+name: openbmc-environment
+
+services:
+  bmc-simulator:
+    build: .
+    container_name: openbmc-day3-lab
+    ports:
+      - "8000:8000"
+    networks:
+      - bmc-net
+
+networks:
+  bmc-net:
+    driver: bridge

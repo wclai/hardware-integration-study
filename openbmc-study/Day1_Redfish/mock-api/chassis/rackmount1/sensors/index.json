@@ -1,0 +1,15 @@
+{
+  "@odata.id": "/redfish/v1/Chassis/rackmount1/Sensors/CPU1_Temp",
+  "@odata.type": "#Sensor.v1_2_0.Sensor",
+  "Id": "CPU1_Temp",
+  "Name": "CPU 1 Core Temperature",
+  "Reading": 52.8,
+  "ReadingUnits": "Cel",
+  "Status": {
+    "State": "Enabled",
+    "Health": "OK"
+  },
+  "Thresholds": {
+    "UpperCritical": { "Reading": 95.0 }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "@odata.id": "/redfish/v1/Systems/system1",
+  "@odata.type": "#ComputerSystem.v1_15_0.ComputerSystem",
+  "Id": "system1",
+  "Name": "SaaS-PM-Internal-Server",
+  "SystemType": "Physical",
+  "Manufacturer": "OpenBMC-Project",
+  "Model": "Cloud-Native-Server-v2",
+  "SerialNumber": "TW-2026-PM-001",
+  "Status": {
+    "State": "Enabled",
+    "Health": "OK"
+  },
+  "PowerState": "On",
+  "ProcessorSummary": {
+    "Count": 2,
+    "Model": "Intel(R) Xeon(R) Gold 6230",
+    "Status": { "Health": "OK" }
+  },
+  "MemorySummary": {
+    "TotalSystemMemoryGiB": 256,
+    "Status": { "Health": "OK" }
+  }
+}

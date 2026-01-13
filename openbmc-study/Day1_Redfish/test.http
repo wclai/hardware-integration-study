@@ -1,0 +1,61 @@
+# ==========================================================
+# Day 1: Redfish Northbound API Verification
+# ==========================================================
+
+# 1. Configuration
+@rest-client.verifySSL = false
+@baseUrl = https://127.0.0.1:2443
+@auth = Basic root 0penBmc
+@contentType = application/json
+
+### 
+# @name ServiceRoot
+# 2. Entry Point (Service Root)
+# Purpose: Verify the BMC is alive and discover available resources.
+GET {{baseUrl}}/redfish/v1
+Authorization: {{auth}}
+
+---
+
+###
+# @name SystemView
+# 3. Logical View (Systems)
+# Purpose: Check CPU/RAM summary and Power State (On/Off).
+GET {{baseUrl}}/redfish/v1/Systems/system
+Authorization: {{auth}}
+
+---
+
+###
+# @name PhysicalView
+# 4. Physical View (Chassis)
+# Purpose: Check Serial Number, Manufacturer, and Model.
+GET {{baseUrl}}/redfish/v1/Chassis/chassis
+Authorization: {{auth}}
+
+---
+
+###
+# @name ThermalView
+# 5. Environmental View (Thermal)
+# Purpose: Verify Fan Speeds (RPM) and Temperature readings.
+GET {{baseUrl}}/redfish/v1/Chassis/chassis/Thermal
+Authorization: {{auth}}
+
+---
+
+###
+# @name SensorList
+# 6. Detailed Sensor List
+# Purpose: Get the list of every individual sensor on the I2C bus.
+GET {{baseUrl}}/redfish/v1/Chassis/chassis/Sensors
+Authorization: {{auth}}
+
+---
+
+###
+# @name BMCManager
+# 7. Manager View (The BMC Hardware)
+# Purpose: Verify Firmware Version and Management Status.
+GET {{baseUrl}}/redfish/v1/Managers/bmc
+Authorization: {{auth}}

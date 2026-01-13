@@ -1,0 +1,19 @@
+{
+  "@odata.id": "/redfish/v1/Chassis/rackmount1",
+  "@odata.type": "#Chassis.v1_15_0.Chassis",
+  "Id": "rackmount1",
+  "Name": "Main-Chassis",
+  "ChassisType": "RackMount",
+  "Manufacturer": "Foxconn-for-OpenBMC",
+  "Model": "Standard-2U-Chassis",
+  "Status": {
+    "State": "Enabled",
+    "Health": "OK"
+  },
+  "Thermal": {
+    "@odata.id": "/redfish/v1/Chassis/rackmount1/Thermal"
+  },
+  "Sensors": {
+    "@odata.id": "/redfish/v1/Chassis/rackmount1/Sensors"
+  }
+}

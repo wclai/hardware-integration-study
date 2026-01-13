@@ -1,0 +1,9 @@
+# Bypass self-signed certificate restrictions
+@rest-client.verifySSL = false
+
+@baseUrl = https://localhost:2443
+@auth = Basic root 0penBmc
+
+### 1. Get Service Root (Entry Point)
+GET {{baseUrl}}/redfish/v1
+Authorization: {{auth}}
